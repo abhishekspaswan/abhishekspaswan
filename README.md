@@ -16,7 +16,7 @@
 ---
 
 ### 👨‍💻 About Me
-- 🎓 MCA (Data Science) Student at **Sri Balaji University, Pune (SBUP)**  
+- 🎓 MCA (Data Science) at **Sri Balaji University, Pune (SBUP)**  
 - 📊 Passionate about **Machine Learning, Predictive Modelling & Data Analytics**  
 - 🤖 Love building **ML models, dashboards, and end-to-end data apps**  
 - 📚 Always learning: AI, Deep Learning, Cloud, and MLOps  
